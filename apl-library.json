@@ -1,20 +1,20 @@
 {
-  "name": "ec2_metadata",
-  "package": "ec2-metadata",
-  "version": "1.0.0",
-  "title": "مكتبة ec2_metadata — مكتبة ec2_metadata للغة APL للغة APL",
-  "description": "مكتبة ec2_metadata للغة APL. كلمات عربية للغة APL تلف حزمة ec2_metadata.",
-  "entry": "ec2_metadata_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ec2-metadata"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ec2_metadata"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ec2_metadata"
+ "name": "ec2_metadata",
+ "package": "ec2-metadata",
+ "version": "1.0.0",
+ "title": "مكتبة ec2_metadata للغة APL",
+ "description": "مكتبة ec2_metadata للغة APL. كلمات عربية للغة APL تلف حزمة ec2_metadata.",
+ "entry": "ec2_metadata_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ec2-metadata"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ec2_metadata"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ec2_metadata"
 }
